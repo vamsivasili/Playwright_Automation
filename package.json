@@ -1,0 +1,26 @@
+{
+  "name": "playwright_automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression_tests": "npx playwright test",
+    "web_tests": "npx playwright test --grep @Web",
+    "API_tests": "npx playwright test --grep @API",
+    "Safari_config_tests": "npx playwright test --config=playwright.config1.js --project=safari"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "allure-playwright": "^3.0.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}
